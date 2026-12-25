@@ -21,3 +21,5 @@ Zwei Läufer, 14 Etappen, 100 Schritte. Der Branch `gh-pages` enthält nur diese
 | `seite.js`, `stil.css`, `index.html` | Anzeige |
 
 Schriften: Anton und Archivo (SIL Open Font License, siehe `schrift/`). Gebaut mit Claude Code.
+
+Den Namen des Repos liest die Seite aus ihrer Adresse. Nach einem Umbenennen muss nur die Vorschau (`og:image` in `index.html`) angepasst werden.
