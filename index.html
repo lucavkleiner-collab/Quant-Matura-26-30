@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wettrennen zur Quant-Matura</title>
+<meta name="description" content="Luca K. gegen Luca G.: 100 Schritte bis zur fertigen Quant-App.">
+<meta property="og:title" content="Wettrennen zur Quant-Matura"><meta property="og:description" content="Luca K. gegen Luca G.: 100 Schritte bis zur fertigen Quant-App."><meta property="og:type" content="website">
+<meta property="og:image" content="https://lucavkleiner-collab.github.io/Quant-Matura-26-30/vorschau.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="symbol.png"><link rel="apple-touch-icon" href="symbol.png">
+<link rel="preload" href="schrift/anton.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="stil.css"></head><body>
+<header class="start"><div class="buehne"><h1 id="titel"><span>Gleichstand</span></h1><canvas id="bild" role="img" aria-label="Zwei Läufer aus Lichtpunkten rennen nebeneinander, mit den Startnummern K und G"></canvas></div>
+<div class="tafel"><div class="in">
+<div class="seite k"><b>Luca K.</b><span class="gross" id="zk">0</span><small id="sk"></small></div>
+<div class="mitte"><p id="lage"></p><div class="knoepfe"><a class="knopf" href="#eintragen">Schritt eintragen</a><button id="spulen" type="button">Rennen vorspulen</button></div></div>
+<div class="seite g"><b>Luca G.</b><span class="gross" id="zg">0</span><small id="sg"></small></div>
+</div></div></header>
+
+<section class="weiss" id="eintragen"><div class="in zwei"><div>
+<h2 id="etitel"></h2><p id="etext"></p><p class="uhr"><span class="gross" id="tage"></span> <span id="tagetext"></span></p></div>
+<form id="form"><fieldset><legend>Wer bist du?</legend><div class="wahl"><label class="k"><input type="radio" name="wer" value="k" id="werk"><span>Luca K.</span></label><label class="g"><input type="radio" name="wer" value="g" id="werg"><span>Luca G.</span></label></div></fieldset>
+<div id="schritte"></div><button class="knopf" id="senden" disabled>Auf GitHub eintragen</button><p class="klein" id="hinweis" role="status"></p></form>
+</div></section>
+
+<section class="blau"><div class="in"><h2>Das Ziel: eure App</h2><p>Jede Etappe baut ein Teil. Es füllt sich mit jedem Schritt und leuchtet, sobald beide die Prüfung bestanden haben. <b id="appstand"></b></p>
+<div class="app"><div class="leiste"><i></i><i></i><i></i><span>Ein erfundener Quant-Fonds, nur Simulation</span></div><ol id="app"></ol></div></div></section>
+
+<section class="schwarz"><div class="in"><h2 id="ktitel">Zwei Kurse gegen den Zeitplan</h2><p>Jede Linie ist ein Läufer. Die gestrichelte Linie zeigt, wo beide nach Zeitplan stehen müssten.</p>
+<div class="kurs"><svg id="kurs" role="img" aria-labelledby="ktitel"></svg><div id="tipp" hidden></div></div>
+<div id="wochen"></div></div></section>
+
+<section class="weiss"><div class="in"><h2>Die 14 Etappen</h2><p>Zum Aufklappen. Blau zählt für Luca K., Schwarz für Luca G.</p><div id="liste"></div></div></section>
+
+<section class="schwarz"><div class="in"><h2>Die Regeln</h2><div class="regeln">
+<div><h3>Jeder Schritt zählt eins</h3><p>Vorne ist, wer mehr Schritte hat. Bei gleich vielen entscheiden die Etappensiege. Den Sieg holt, wer eine Etappe zuerst ganz geschafft hat.</p></div>
+<div><h3>Das Tor öffnet nur zu zweit</h3><p>Wer schneller ist, wartet, bis der andere auch bestanden hat. Erst dann beginnt die nächste Etappe. Ins Ziel kommen also beide oder keiner.</p></div>
+<div><h3>Geprüft wird ohne KI</h3><p>Jeder legt jede Prüfung allein ab. Erlaubt sind der eigene Code und das Laborjournal. Ein Modell, das den Markt nicht schlägt, ist trotzdem bestanden, wenn ehrlich gerechnet wurde.</p></div>
+<div><h3>Einträge sind öffentlich</h3><p>Jeder Eintrag ist ein Issue auf GitHub. Es zählen nur Einträge von Mitgliedern des Projekts. Einen falschen Eintrag schliesst ihr dort mit «Close as not planned», dann verschwindet er aus dem Rennen.</p></div></div>
+<div class="knoepfe"><button id="teilen" type="button">Rennen teilen</button><button id="laden" type="button">Stand neu laden</button><a id="repo">Projekt auf GitHub</a></div><p class="klein" id="meld" role="status"></p></div></section>
+<div id="sim" hidden><span id="simtext"></span><button id="simaus" type="button">Beenden</button></div>
+<noscript><p style="padding:20px">Diese Seite braucht JavaScript, um den Stand von GitHub zu laden.</p></noscript>
+<script type="module" src="seite.js"></script></body></html>
